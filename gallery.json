@@ -1,0 +1,122 @@
+[
+  {
+    "id": "panda",
+    "size": 64,
+    "colors": 32,
+    "lines": false,
+    "title": [
+      "小熊猫",
+      "Red panda"
+    ],
+    "caption": [
+      "注意耳缘的细毛和鼻尖的小亮点。",
+      "Watch the fur around the ears and the pinpoint of light on the nose."
+    ],
+    "credit": "generated"
+  },
+  {
+    "id": "lake",
+    "size": 80,
+    "colors": 24,
+    "lines": false,
+    "title": [
+      "雪山晨光",
+      "Alpine dawn"
+    ],
+    "caption": [
+      "远山、树线和湖中倒影有不同的明暗层次。",
+      "Compare the ridgeline, the tree line and the reflection."
+    ],
+    "credit": "generated"
+  },
+  {
+    "id": "pilot",
+    "size": 48,
+    "colors": 16,
+    "lines": false,
+    "title": [
+      "迎风飞行",
+      "Into the wind"
+    ],
+    "caption": [
+      "观察护目镜的反光和红围巾的边缘。",
+      "Look at the goggle reflections and the edge of the scarf."
+    ],
+    "credit": "generated"
+  },
+  {
+    "id": "tram",
+    "size": 72,
+    "colors": 24,
+    "lines": true,
+    "title": [
+      "午后电车",
+      "Sunlit tram"
+    ],
+    "caption": [
+      "电线和窗框很细，缩得过小仍会断开。",
+      "Wires and window frames can still break at small sizes."
+    ],
+    "credit": "generated"
+  },
+  {
+    "id": "elixir",
+    "size": 40,
+    "colors": 16,
+    "lines": true,
+    "title": [
+      "星光药水",
+      "Starlight elixir"
+    ],
+    "caption": [
+      "透明空格不占用色板，留意瓶口和吊绳。",
+      "Empty pixels cost no colors. Look at the cork and the red cord."
+    ],
+    "credit": "generated"
+  },
+  {
+    "id": "chelsea",
+    "size": 56,
+    "colors": 24,
+    "lines": false,
+    "title": [
+      "切尔西",
+      "Chelsea"
+    ],
+    "caption": [
+      "毛发是密集纹理，增强过度容易出现杂点。",
+      "Fur can look speckled when details are pushed too far."
+    ],
+    "credit": "Stefan van der Walt · CC0"
+  },
+  {
+    "id": "coffee",
+    "size": 48,
+    "colors": 16,
+    "lines": false,
+    "title": [
+      "咖啡时光",
+      "Coffee break"
+    ],
+    "caption": [
+      "杯沿的曲线和银匙的高光是两个不同的考验。",
+      "Look for the curve of the rim and the reflections on the spoon."
+    ],
+    "credit": "Rachel Michetti · CC0"
+  },
+  {
+    "id": "cable",
+    "size": 48,
+    "colors": 16,
+    "lines": true,
+    "title": [
+      "落日缆车",
+      "Sunset cable car"
+    ],
+    "caption": [
+      "打开细线保护，看缆线能否跨过一整片天空。",
+      "Enable line protection and follow the cable across the sky."
+    ],
+    "credit": "procedural"
+  }
+]
