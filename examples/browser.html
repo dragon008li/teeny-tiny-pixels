@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Teeny Tiny Pixels · Minimal browser example</title>
+<style>
+  body{max-width:48rem;margin:3rem auto;padding:0 1rem;font:1rem/1.5 system-ui;background:#faf8f4;color:#28252a}
+  canvas{width:100%;image-rendering:pixelated;border-radius:12px}
+</style>
+<h1>One image, sixteen colors</h1>
+<p id="status">Loading the local module…</p>
+<canvas aria-label="Cable car in sixteen colors"></canvas>
+<script src="../web/pixels.js"></script>
+<script>
+  async function run() {
+    const source = new Image();
+    source.src = "./source.png";
+    const [engine] = await Promise.all([TeenyTinyPixels.create("../web/pixels.wasm"), source.decode()]);
+    const tmp = document.createElement("canvas");
+    tmp.width = source.naturalWidth;
+    tmp.height = source.naturalHeight;
+    const ctx = tmp.getContext("2d");
+    ctx.drawImage(source, 0, 0);
+    const image = ctx.getImageData(0, 0, tmp.width, tmp.height);
+    const grid = engine.pixelate(image.data, image.width, image.height, {size:48, colors:16, lines:true});
+    const out = document.querySelector("canvas");
+    out.width = grid.width;
+    out.height = grid.height;
+    out.getContext("2d").putImageData(new ImageData(grid.rgba, grid.width, grid.height), 0, 0);
+    document.querySelector("#status").textContent = grid.width + " × " + grid.height + " · " + grid.palette.length + " colors";
+  }
+  run().catch(() => { document.querySelector("#status").textContent = "Serve the project root over HTTP to load the WebAssembly file."; });
+</script>
+</html>

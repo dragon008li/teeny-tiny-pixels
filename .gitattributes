@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.png binary
+*.woff2 binary
+*.wasm binary
+*.zip binary
+
+# Preserve the original spacing in these two vendor notices.
+licenses/LLVM.txt whitespace=-blank-at-eof
+licenses/MinGW-w64-runtime.txt whitespace=-blank-at-eol,-space-before-tab

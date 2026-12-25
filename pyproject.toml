@@ -1,0 +1,28 @@
+[build-system]
+requires = ["scikit-build-core>=0.11"]
+build-backend = "scikit_build_core.build"
+
+[project]
+name = "teeny-tiny-pixels"
+version = "0.3.0"
+description = "Turn images into tiny pixel art with structure-aware downscaling, thin-line protection and custom palettes."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE", "licenses/*.txt"]
+keywords = ["pixelation", "downscaling", "pixel-art", "color-quantization", "oklab"]
+dependencies = [
+    "numpy>=2.0",
+    "Pillow>=10.4",
+]
+
+[project.scripts]
+teeny-tiny-pixels = "teeny_tiny_pixels.__main__:main"
+
+[tool.scikit-build]
+wheel.packages = ["src/teeny_tiny_pixels"]
+wheel.py-api = "py3"
+sdist.exclude = ["web", "scripts", "docs", ".github", ".gdignore", "dist", ".venv", ".ruff_cache", "**/__pycache__"]
+
+[tool.ruff]
+line-length = 100

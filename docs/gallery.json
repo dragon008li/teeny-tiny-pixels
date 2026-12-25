@@ -1,0 +1,637 @@
+{
+  "version": "0.3.0",
+  "inputs": {
+    "panda": {
+      "path": "web/gallery/panda.png",
+      "origin": "generated",
+      "sha256": "e14c93afeae51dfb4b54c70146ca65de81358284bcfd6036aedab69f6a0ec6ec"
+    },
+    "lake": {
+      "path": "web/gallery/lake.png",
+      "origin": "generated",
+      "sha256": "11d7e04dfd43de82f8e19d3d1770a12a3a3e5522a27e67ed866747f4303378c8"
+    },
+    "pilot": {
+      "path": "web/gallery/pilot.png",
+      "origin": "generated",
+      "sha256": "996b693315974e2c8eb1515b2764a4656e4b288073f62e7de9a4e48b5dde498f"
+    },
+    "tram": {
+      "path": "web/gallery/tram.png",
+      "origin": "generated",
+      "sha256": "19a626e3944586ff88745afba542566e95ad7f49d6823a54c571a1e948292867"
+    },
+    "elixir": {
+      "path": "web/gallery/elixir.png",
+      "origin": "generated",
+      "sha256": "702f0fce84b9f10258b9f60ff5408c25a2ae089ef0952a532d44b8317d76ad87"
+    },
+    "chelsea": {
+      "path": "web/gallery/chelsea.png",
+      "origin": "Stefan van der Walt · CC0",
+      "sha256": "596aa1e7cb875eb79f437e310381d26b338a81c2da23439704a73c4651e8c4bb"
+    },
+    "coffee": {
+      "path": "web/gallery/coffee.png",
+      "origin": "Rachel Michetti · CC0",
+      "sha256": "cc02f8ca188b167c775a7101b5d767d1e71792cf762c33d6fa15a4599b5a8de7"
+    },
+    "cable": {
+      "path": "web/gallery/cable.png",
+      "origin": "procedural",
+      "sha256": "d035acb9c1587e6490c719d8638fdf839b3e81ce71fec571338d53f2671077e4"
+    }
+  },
+  "outputs": {
+    "docs/gallery/panda.png": {
+      "input": "panda",
+      "method": "pixelate",
+      "size": 64,
+      "colors": 32,
+      "lines": false,
+      "dimensions": [
+        64,
+        43
+      ],
+      "colors_used": 32,
+      "scale": 9,
+      "rgba_sha256": "e1780847e155ea1302301d146b931a92fab2475fc610d2c2ca0c5f61f93f7d6b"
+    },
+    "docs/gallery/lake.png": {
+      "input": "lake",
+      "method": "pixelate",
+      "size": 80,
+      "colors": 24,
+      "lines": false,
+      "dimensions": [
+        80,
+        53
+      ],
+      "colors_used": 24,
+      "scale": 7,
+      "rgba_sha256": "5a0b80f568ae55e400de2320d20dd24278011f1804dddf45b0eb42eaac5f0429"
+    },
+    "docs/gallery/pilot.png": {
+      "input": "pilot",
+      "method": "pixelate",
+      "size": 48,
+      "colors": 16,
+      "lines": false,
+      "dimensions": [
+        48,
+        32
+      ],
+      "colors_used": 16,
+      "scale": 12,
+      "rgba_sha256": "846e079c079df2978635759cae9ee4691cfcca93d694588958f9045eea2d34ac"
+    },
+    "docs/gallery/tram.png": {
+      "input": "tram",
+      "method": "pixelate",
+      "size": 72,
+      "colors": 24,
+      "lines": true,
+      "dimensions": [
+        72,
+        48
+      ],
+      "colors_used": 24,
+      "scale": 8,
+      "rgba_sha256": "da1c140387f6547d9492bab4cd5415c12ca1bf161f4a94b8fbcedb82c6accaf6"
+    },
+    "docs/gallery/elixir.png": {
+      "input": "elixir",
+      "method": "pixelate",
+      "size": 40,
+      "colors": 16,
+      "lines": true,
+      "dimensions": [
+        40,
+        40
+      ],
+      "colors_used": 16,
+      "scale": 14,
+      "rgba_sha256": "673e7bce82eca3e383ed986ad232e7b93f88e05b3414fec336d938755258dce9"
+    },
+    "docs/gallery/chelsea.png": {
+      "input": "chelsea",
+      "method": "pixelate",
+      "size": 56,
+      "colors": 24,
+      "lines": false,
+      "dimensions": [
+        56,
+        37
+      ],
+      "colors_used": 24,
+      "scale": 10,
+      "rgba_sha256": "43d40146fbea1ef4b64d487a4e2afe4ee2e8f98dd14670fb15b28b70e939e8dd"
+    },
+    "docs/gallery/coffee.png": {
+      "input": "coffee",
+      "method": "pixelate",
+      "size": 48,
+      "colors": 16,
+      "lines": false,
+      "dimensions": [
+        48,
+        32
+      ],
+      "colors_used": 16,
+      "scale": 12,
+      "rgba_sha256": "f67c737f80ee7416e6a220e41620d2293cc8491ae0cdf71cf838d8bed99a9d43"
+    },
+    "docs/gallery/cable.png": {
+      "input": "cable",
+      "method": "pixelate",
+      "size": 48,
+      "colors": 16,
+      "lines": true,
+      "dimensions": [
+        48,
+        32
+      ],
+      "colors_used": 16,
+      "scale": 12,
+      "rgba_sha256": "636bae5c0cd424de375e28f00f1c0167d90f6fb14778eece27af9c706b69c917"
+    },
+    "docs/compare/panda-auto.png": {
+      "input": "panda",
+      "method": "pixelate",
+      "size": 64,
+      "colors": "auto",
+      "dimensions": [
+        64,
+        43
+      ],
+      "colors_used": 42,
+      "scale": 9,
+      "rgba_sha256": "ec30310174f4df932c033fed7a9d2cd1102abce46942e5309a61648f0630aeb5"
+    },
+    "docs/compare/size-24.png": {
+      "input": "panda",
+      "method": "pixelate",
+      "size": 24,
+      "palette": [
+        "#1F1A13",
+        "#34360B",
+        "#402C22",
+        "#4A530F",
+        "#50736C",
+        "#5F6D18",
+        "#623C27",
+        "#678A79",
+        "#718E22",
+        "#7D9E98",
+        "#8B451D",
+        "#90A865",
+        "#977955",
+        "#9BB3AE",
+        "#A3BD33",
+        "#B16023",
+        "#B5936D",
+        "#C6B485",
+        "#C8CDCA",
+        "#CE7327",
+        "#CED579",
+        "#F5A045",
+        "#F5EADA",
+        "#F6CD90"
+      ],
+      "dimensions": [
+        24,
+        16
+      ],
+      "colors_used": 24,
+      "scale": 24,
+      "rgba_sha256": "592f8298d5b319b86880a3ac91bd40d835a2bf15d686d79d6bd66c1bd8e7a7fa"
+    },
+    "docs/compare/size-48.png": {
+      "input": "panda",
+      "method": "pixelate",
+      "size": 48,
+      "palette": [
+        "#1F1A13",
+        "#34360B",
+        "#402C22",
+        "#4A530F",
+        "#50736C",
+        "#5F6D18",
+        "#623C27",
+        "#678A79",
+        "#718E22",
+        "#7D9E98",
+        "#8B451D",
+        "#90A865",
+        "#977955",
+        "#9BB3AE",
+        "#A3BD33",
+        "#B16023",
+        "#B5936D",
+        "#C6B485",
+        "#C8CDCA",
+        "#CE7327",
+        "#CED579",
+        "#F5A045",
+        "#F5EADA",
+        "#F6CD90"
+      ],
+      "dimensions": [
+        48,
+        32
+      ],
+      "colors_used": 24,
+      "scale": 12,
+      "rgba_sha256": "5fb2c7d84953278a4bc0d00052ffffc9aa517f499d13954be421649d2f0c115d"
+    },
+    "docs/compare/size-96.png": {
+      "input": "panda",
+      "method": "pixelate",
+      "size": 96,
+      "palette": [
+        "#1F1A13",
+        "#34360B",
+        "#402C22",
+        "#4A530F",
+        "#50736C",
+        "#5F6D18",
+        "#623C27",
+        "#678A79",
+        "#718E22",
+        "#7D9E98",
+        "#8B451D",
+        "#90A865",
+        "#977955",
+        "#9BB3AE",
+        "#A3BD33",
+        "#B16023",
+        "#B5936D",
+        "#C6B485",
+        "#C8CDCA",
+        "#CE7327",
+        "#CED579",
+        "#F5A045",
+        "#F5EADA",
+        "#F6CD90"
+      ],
+      "dimensions": [
+        96,
+        64
+      ],
+      "colors_used": 24,
+      "scale": 6,
+      "rgba_sha256": "17467d0d8ffe6375c9aea63b5852384bdb3aae1cc5b16c279df03ab66509d42a"
+    },
+    "docs/compare/colors-4.png": {
+      "input": "pilot",
+      "method": "pixelate",
+      "size": 48,
+      "colors": 4,
+      "dimensions": [
+        48,
+        32
+      ],
+      "colors_used": 4,
+      "scale": 12,
+      "rgba_sha256": "9aa308719422a4018e929d27353986acfb53e100a09ae5db6746b85f79f4b72c"
+    },
+    "docs/compare/colors-8.png": {
+      "input": "pilot",
+      "method": "pixelate",
+      "size": 48,
+      "colors": 8,
+      "dimensions": [
+        48,
+        32
+      ],
+      "colors_used": 8,
+      "scale": 12,
+      "rgba_sha256": "9c7058f72eed01fe5ebe9d6e5cfdf6904d370c48ea066a44575a34a7d53ce4d3"
+    },
+    "docs/compare/colors-16.png": {
+      "input": "pilot",
+      "method": "pixelate",
+      "size": 48,
+      "colors": 16,
+      "dimensions": [
+        48,
+        32
+      ],
+      "colors_used": 16,
+      "scale": 12,
+      "rgba_sha256": "846e079c079df2978635759cae9ee4691cfcca93d694588958f9045eea2d34ac"
+    },
+    "docs/compare/colors-32.png": {
+      "input": "pilot",
+      "method": "pixelate",
+      "size": 48,
+      "colors": 32,
+      "dimensions": [
+        48,
+        32
+      ],
+      "colors_used": 32,
+      "scale": 12,
+      "rgba_sha256": "fe3679ddb2c2f74e2d70335afd48744d5668f1ae554fdee2da9f63a4e4a06d9d"
+    },
+    "docs/compare/detail-0.png": {
+      "input": "chelsea",
+      "method": "pixelate",
+      "size": 48,
+      "palette": [
+        "#0E0D09",
+        "#221C0F",
+        "#2D1405",
+        "#34281A",
+        "#422411",
+        "#4E311A",
+        "#5C3920",
+        "#624634",
+        "#6E492D",
+        "#712E07",
+        "#755446",
+        "#7D3F15",
+        "#82512B",
+        "#855D43",
+        "#8C6E60",
+        "#92633C",
+        "#9B6C46",
+        "#A38170",
+        "#A47754",
+        "#B38562",
+        "#B39487",
+        "#BDA39D",
+        "#C1926E",
+        "#C9B2B0"
+      ],
+      "detail": 0.0,
+      "dimensions": [
+        48,
+        32
+      ],
+      "colors_used": 23,
+      "scale": 12,
+      "rgba_sha256": "6e12e7393ed80df759af8c668267f62b35243d856ba5da961d50a5c035a21d60"
+    },
+    "docs/compare/detail-50.png": {
+      "input": "chelsea",
+      "method": "pixelate",
+      "size": 48,
+      "palette": [
+        "#0E0D09",
+        "#221C0F",
+        "#2D1405",
+        "#34281A",
+        "#422411",
+        "#4E311A",
+        "#5C3920",
+        "#624634",
+        "#6E492D",
+        "#712E07",
+        "#755446",
+        "#7D3F15",
+        "#82512B",
+        "#855D43",
+        "#8C6E60",
+        "#92633C",
+        "#9B6C46",
+        "#A38170",
+        "#A47754",
+        "#B38562",
+        "#B39487",
+        "#BDA39D",
+        "#C1926E",
+        "#C9B2B0"
+      ],
+      "detail": 0.5,
+      "dimensions": [
+        48,
+        32
+      ],
+      "colors_used": 24,
+      "scale": 12,
+      "rgba_sha256": "ac4ba0b886be18a5ed86c7453deec6c84fdf27126e7f56f5791d11518e7adcf7"
+    },
+    "docs/compare/detail-100.png": {
+      "input": "chelsea",
+      "method": "pixelate",
+      "size": 48,
+      "palette": [
+        "#0E0D09",
+        "#221C0F",
+        "#2D1405",
+        "#34281A",
+        "#422411",
+        "#4E311A",
+        "#5C3920",
+        "#624634",
+        "#6E492D",
+        "#712E07",
+        "#755446",
+        "#7D3F15",
+        "#82512B",
+        "#855D43",
+        "#8C6E60",
+        "#92633C",
+        "#9B6C46",
+        "#A38170",
+        "#A47754",
+        "#B38562",
+        "#B39487",
+        "#BDA39D",
+        "#C1926E",
+        "#C9B2B0"
+      ],
+      "detail": 1.0,
+      "dimensions": [
+        48,
+        32
+      ],
+      "colors_used": 24,
+      "scale": 12,
+      "rgba_sha256": "e186bb86ceb97b700ddab6415d6c8a2ac7ed28ad8c93c9913ed9e42fc768a958"
+    },
+    "docs/compare/lines-off.png": {
+      "input": "cable",
+      "method": "pixelate",
+      "size": 48,
+      "palette": [
+        "#1C314A",
+        "#3E5072",
+        "#4A4154",
+        "#758EA3",
+        "#796983",
+        "#7A424A",
+        "#88CACC",
+        "#A89A96",
+        "#BC828B",
+        "#C63241",
+        "#D4A48A",
+        "#E1D9AE",
+        "#F2B586",
+        "#F84832",
+        "#FF5938",
+        "#FFEEAB"
+      ],
+      "lines": false,
+      "dimensions": [
+        48,
+        32
+      ],
+      "colors_used": 16,
+      "scale": 12,
+      "rgba_sha256": "51ae356fb5551cd53b956237a9a0dcb011e3323168b64c4aadded5de3fa81eda"
+    },
+    "docs/compare/lines-on.png": {
+      "input": "cable",
+      "method": "pixelate",
+      "size": 48,
+      "palette": [
+        "#1C314A",
+        "#3E5072",
+        "#4A4154",
+        "#758EA3",
+        "#796983",
+        "#7A424A",
+        "#88CACC",
+        "#A89A96",
+        "#BC828B",
+        "#C63241",
+        "#D4A48A",
+        "#E1D9AE",
+        "#F2B586",
+        "#F84832",
+        "#FF5938",
+        "#FFEEAB"
+      ],
+      "lines": true,
+      "dimensions": [
+        48,
+        32
+      ],
+      "colors_used": 16,
+      "scale": 12,
+      "rgba_sha256": "76695418eacf8a10b4a6a817c4604972ba677a480203ca1b13b630f046002e32"
+    },
+    "docs/compare/dusk.png": {
+      "input": "lake",
+      "method": "pixelate",
+      "size": 64,
+      "palette": [
+        "#182B42",
+        "#465A78",
+        "#8AB9C0",
+        "#D78B8B",
+        "#FF5438",
+        "#FFF2B3"
+      ],
+      "dimensions": [
+        64,
+        43
+      ],
+      "colors_used": 6,
+      "scale": 9,
+      "rgba_sha256": "cad849d329d694c8d0c71b4f578ebc5437225b1ff1c1b8e29a4ef95c3b4a7af3"
+    },
+    "docs/compare/mono.png": {
+      "input": "lake",
+      "method": "pixelate",
+      "size": 64,
+      "palette": [
+        "#171923",
+        "#65646B",
+        "#AEABB0",
+        "#FCFBF5"
+      ],
+      "dimensions": [
+        64,
+        43
+      ],
+      "colors_used": 4,
+      "scale": 9,
+      "rgba_sha256": "14fa948c0cbb80f40587e9c0e560f1ccaa2ebfe39cf2eab1cefaa6d997fd1ade"
+    },
+    "docs/compare/mint.png": {
+      "input": "lake",
+      "method": "pixelate",
+      "size": 64,
+      "palette": [
+        "#0D222B",
+        "#18424C",
+        "#26686C",
+        "#489D91",
+        "#6DBB9C",
+        "#A7DCB3",
+        "#D2EDBF",
+        "#F5F9D7"
+      ],
+      "dimensions": [
+        64,
+        43
+      ],
+      "colors_used": 8,
+      "scale": 9,
+      "rgba_sha256": "d78b9dfa8dfb31ca8c817cee8dd8aaa25df42913e6113b4b8183ba47c09b445c"
+    },
+    "docs/compare/berry.png": {
+      "input": "lake",
+      "method": "pixelate",
+      "size": 64,
+      "palette": [
+        "#26143C",
+        "#512051",
+        "#842965",
+        "#B54C76",
+        "#DD6176",
+        "#F79B7F",
+        "#FFD48C",
+        "#FFF3CE"
+      ],
+      "dimensions": [
+        64,
+        43
+      ],
+      "colors_used": 8,
+      "scale": 9,
+      "rgba_sha256": "da929e95c9031f27249d43b375adecf2a2d38972b3a64d1906fa9a38ffe1034c"
+    },
+    "docs/compare/nearest.png": {
+      "input": "tram",
+      "method": "nearest",
+      "size": 48,
+      "dimensions": [
+        48,
+        32
+      ],
+      "colors_used": 1520,
+      "scale": 12,
+      "rgba_sha256": "5e33abaa1ecf796467c7eef90fb2cb26c355f26711694ab1d31d8e0f96f1f2b5"
+    },
+    "docs/compare/area.png": {
+      "input": "tram",
+      "method": "pixelate",
+      "size": 48,
+      "detail": 0,
+      "dimensions": [
+        48,
+        32
+      ],
+      "colors_used": 1517,
+      "scale": 12,
+      "rgba_sha256": "0f85166ca475aa693e1d0c4c835617b75c2dfed32e5c9a4d687c0edc272a7b2e"
+    },
+    "docs/compare/structure.png": {
+      "input": "tram",
+      "method": "pixelate",
+      "size": 48,
+      "detail": 1,
+      "dimensions": [
+        48,
+        32
+      ],
+      "colors_used": 1509,
+      "scale": 12,
+      "rgba_sha256": "382e0657ac414af69a5a60f92f4a53d6fb70a6568fd38ad11d4c01b070e450d4"
+    }
+  }
+}

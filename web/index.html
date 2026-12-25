@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#fffaf0">
+  <meta name="description" content="Teeny Tiny Pixels · Turn images into pixel art in your browser. Compare resolutions, palettes and thin-line protection, then save a PNG or indexed JSON grid.">
+  <title>Teeny Tiny Pixels · 像素小极了</title>
+  <link rel="icon" type="image/svg+xml" href="mark.svg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap bar">
+      <a class="wordmark" href="#studio"><img src="mark.svg" width="44" height="38" alt="">Teeny Tiny Pixels</a>
+      <nav data-label="pages">
+        <a href="#studio" data-t="studio"></a>
+        <a href="#compare" data-t="compare"></a>
+        <a href="#gallery" data-t="gallery"></a>
+      </nav>
+      <div class="header-actions">
+        <button class="quiet" id="language" type="button"><i data-icon="globe"></i><span id="locale"></span></button>
+        <a class="docs-link" href="#guide"><i data-icon="book"></i><span data-t="guide"></span></a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section id="studio" class="page">
+      <div class="intro">
+        <div>
+          <h1><span data-t="headline"></span><svg class="sparks" viewBox="0 0 50 40" aria-hidden="true" shape-rendering="crispEdges"><path fill="#ff743f" d="M13 6h6v8h5v4h6v6h-6v4h-5v8h-6v-8H8v-4H2v-6h6v-4h5z"/><path fill="#ffc63e" d="M35 0h4v6h6v4h-6v6h-4v-6h-6V6h6z"/><path fill="#ff743f" d="M38 27h5v5h-5z"/></svg></h1>
+          <p data-t="subhead"></p>
+        </div>
+        <div class="open-input">
+          <span class="input-note" data-t="dropHint"></span>
+          <button class="solid upload" id="choose"><i data-icon="folder"></i><span data-t="choose"></span></button>
+          <input hidden type="file" id="file" accept="image/png,image/jpeg,image/webp,image/gif,image/avif,image/bmp">
+        </div>
+      </div>
+
+      <div class="workspace">
+        <div class="left">
+          <div id="previewHome">
+            <div class="panel preview" id="viewer">
+              <div class="stage checker" id="stage">
+                <div class="frame" id="frame">
+                  <img alt="" id="source">
+                  <canvas id="pixels" width="1" height="1"></canvas>
+                  <div class="raster" id="gridOverlay" hidden></div>
+                </div>
+                <span class="tag original" data-t="original"></span>
+                <span class="tag output" data-t="pixelized"></span>
+                <div id="splitter" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" data-label="moveDivider">
+                  <div class="handle"><i data-icon="split"></i></div>
+                </div>
+                <div class="waiting" id="waiting" data-t="converting" hidden></div>
+              </div>
+              <div class="preview-tools">
+                <div class="filename"><i data-icon="photo"></i><strong id="currentName"></strong><span id="sourceSize"></span></div>
+                <div class="views">
+                  <button id="compareView" class="view" aria-pressed="true" data-label="splitView"><i data-icon="compare"></i><span data-t="splitView"></span></button>
+                  <button id="gridView" class="view" aria-pressed="false" data-label="grid"><i data-icon="grid"></i><span data-t="grid"></span></button>
+                  <button id="expand" class="view" data-label="expand"><i data-icon="expand"></i></button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="rail">
+            <div class="rail-head"><strong data-t="sample"></strong><button class="text-link" id="backToUpload" data-t="backToUpload" hidden></button><span id="sampleHint"></span></div>
+            <div class="samples" id="samples"></div>
+          </div>
+        </div>
+
+        <aside class="panel settings" aria-labelledby="settingsTitle">
+          <div class="section-heading">
+            <h2 id="settingsTitle"><i data-icon="tune"></i><span data-t="settings"></span></h2>
+            <button id="reset" class="quiet"><i data-icon="undo"></i><span data-t="reset"></span></button>
+          </div>
+          <div class="setting">
+            <div class="row"><strong data-t="resolution"></strong><output id="dimensions"></output></div>
+            <div id="sizes" class="choices" role="group" data-label="resolution"></div>
+            <form id="custom" class="custom" hidden>
+              <label><span data-t="width"></span><input type="number" min="1" max="256" id="customW" required></label>
+              <span>×</span>
+              <label><span data-t="height"></span><input type="number" min="1" max="256" id="customH" required></label>
+              <button class="apply" data-t="apply"></button>
+            </form>
+          </div>
+          <div class="setting detail-control">
+            <label class="row" for="detail"><strong data-t="detail"></strong><output id="amount" for="detail"></output></label>
+            <input type="range" id="detail" value="100" min="0" max="100" step="1">
+          </div>
+          <div class="row line-setting">
+            <label class="switch-label" for="lines"><strong data-t="lines"></strong><span id="lineHint" data-t="lineHint"></span></label>
+            <input class="toggle" role="switch" type="checkbox" id="lines">
+          </div>
+          <details id="colorOptions" class="color-options">
+            <summary><strong data-t="colorSettings"></strong><span id="colorMode"></span><i data-icon="chevron"></i></summary>
+            <div class="color-controls">
+              <div class="limit-row">
+                <label for="colorLimit" data-t="colorLimit"></label>
+                <input id="colorLimit" type="number" min="1" max="256" step="1" inputmode="numeric" autocomplete="off">
+                <button type="button" id="clearLimit"></button>
+              </div>
+              <div class="row">
+                <button type="button" id="loadPalette" class="quiet"><i data-icon="folder"></i><span data-t="loadPalette"></span></button>
+                <input type="file" id="paletteFile" accept=".json,application/json" hidden>
+                <button type="button" id="autoColor" class="quiet" data-t="autoColor" hidden></button>
+              </div>
+              <div id="swatchWrap" hidden>
+                <div id="swatches" class="swatches"></div>
+                <span class="swatch-caption" id="colorReadout"></span>
+              </div>
+            </div>
+          </details>
+          <div class="exports">
+            <div class="download-group">
+              <div class="download solid">
+                <button id="savePng" disabled><i data-icon="save"></i><span id="pngLabel"></span></button>
+                <button id="scale" aria-expanded="false" aria-controls="scaleMenu" data-label="exportSize"><i data-icon="chevron"></i></button>
+              </div>
+              <div class="scale-menu" id="scaleMenu" hidden></div>
+            </div>
+            <button class="json" id="saveJson" disabled data-label="json"><i data-icon="braces"></i>JSON</button>
+          </div>
+          <p class="privacy"><i data-icon="lock"></i><span data-t="privacy"></span></p>
+        </aside>
+      </div>
+    </section>
+
+    <section id="compare" class="page" hidden>
+      <div class="intro">
+        <div><h1 data-t="compareTitle"></h1><p data-t="compareIntro"></p></div>
+        <button id="ownCase" class="solid upload" disabled><i data-icon="photo"></i><span data-t="useCurrent"></span></button>
+      </div>
+      <div class="modes" id="modes"></div>
+      <div class="experiment panel">
+        <div class="exp-head">
+          <div><h2 id="studyTitle"></h2><p id="studyQuestion"></p></div>
+          <label class="select case-select"><select id="compareSample" data-label="pickSample"></select><i data-icon="chevron"></i></label>
+        </div>
+        <div id="studyResults" class="results" aria-live="polite"></div>
+        <div id="studyNotes" class="study-note"></div>
+      </div>
+      <div class="methods"><h2 data-t="methodTitle"></h2><p data-t="methodText"></p></div>
+    </section>
+
+    <section id="gallery" class="page" hidden>
+      <div class="intro"><div><h1 data-t="galleryTitle"></h1><p data-t="galleryIntro"></p></div></div>
+      <div class="gallery-grid" id="cards"></div>
+      <p class="methods credits"><span data-t="galleryCredit"></span> <button class="text-link" id="viewCredits" data-t="credits"></button></p>
+    </section>
+
+    <section id="guide" class="page" hidden>
+      <div class="intro">
+        <div><h1 data-t="guideTitle"></h1><p data-t="guideIntro"></p></div>
+        <a class="solid upload" href="#studio"><i data-icon="tune"></i><span data-t="studio"></span></a>
+      </div>
+      <div id="manual" class="manual"></div>
+    </section>
+    <div id="failure" role="alert" hidden></div>
+  </main>
+  <footer class="wrap"><div class="footer-left"><img src="mark.svg" alt="" width="24" height="21"><span>Making every pixel count.</span></div><div><span>v0.3.0</span><span class="dot">·</span><button class="quiet" data-t="credits" id="license"></button></div></footer>
+  <dialog id="zoom" data-label="expand"></dialog>
+  <dialog id="about" data-label="credits">
+    <div class="about-head"><h2 data-t="credits"></h2><button class="view" id="closeAbout" data-label="close"><i data-icon="close"></i></button></div>
+    <div id="licenses"></div>
+  </dialog>
+  <div class="drop" id="drop" hidden><i data-icon="folder"></i><strong data-t="drop"></strong></div>
+  <div id="toast" role="status" aria-live="polite" hidden></div>
+  <script src="pixels.js"></script>
+  <script src="comparisons.js"></script>
+  <script src="content.js"></script>
+  <script src="guide.js"></script>
+  <script src="explore.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
