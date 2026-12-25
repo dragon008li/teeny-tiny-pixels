@@ -6,7 +6,7 @@
 
 Teeny Tiny Pixels 把照片、插画和透明图标缩成小尺寸像素画，尽量留住眼神光、轮廓和细线。给出目标尺寸，就能在浏览器中自动选色，导出 PNG 或带颜色编号的 JSON 网格。Python、命令行和原生应用也能离线使用同一套 C++ 核心。
 
-[打开体验站的方法](#浏览器体验站) · [图库与效果对照](docs/gallery.zh-CN.md) · [使用指南与代码示例](docs/usage.zh-CN.md) · [素材来源](docs/ASSETS.md)
+**[在线体验](https://dragon008li.github.io/teeny-tiny-pixels/?lang=zh)** · [图库与效果对照](docs/gallery.zh-CN.md) · [使用指南与代码示例](docs/usage.zh-CN.md) · [版本下载](https://github.com/dragon008li/teeny-tiny-pixels/releases) · [素材来源](docs/ASSETS.md)
 
 | 小熊猫原图 | 64 × 43 格 · 自动选出 42 色 |
 |:--:|:--:|
@@ -32,13 +32,13 @@ Teeny Tiny Pixels 把照片、插画和透明图标缩成小尺寸像素画，�
 
 [静态站](web/)已包含 WebAssembly 模块、字体和示例。拖入或粘贴一张图片，调整分辨率，拉动分隔线查看轮廓和细节，再下载 PNG 或 JSON。需要限制色数、取消限色或导入自己的色板时，再展开「颜色」。转换在浏览器内完成，图片不上传，没有后端和访问统计。
 
-在仓库根目录运行下面的命令，打开[本机体验站](http://127.0.0.1:8080/?lang=zh)。
+直接打开[中文像素工坊](https://dragon008li.github.io/teeny-tiny-pixels/?lang=zh)即可使用。想在本机运行时，在仓库根目录执行下面的命令，再打开[本机体验站](http://127.0.0.1:8080/?lang=zh)。
 
 ```sh
 python -m http.server 8080 --bind 127.0.0.1 --directory web
 ```
 
-拿到离线版后，双击 **Teeny Tiny Pixels.html** 即可。运行 `python scripts/package.py` 可重新打包。部署静态站时，把 `web/` 内的文件放到网站目录，服务器将 `.wasm` 作为 `application/wasm` 提供。放在子路径下也能使用。
+离线使用时，从[版本下载页](https://github.com/dragon008li/teeny-tiny-pixels/releases)下载 **Teeny-Tiny-Pixels.html**，用现代浏览器打开即可。运行 `python scripts/package.py` 可重新打包。部署静态站时，把 `web/` 内的文件放到网站目录，服务器将 `.wasm` 作为 `application/wasm` 提供。放在子路径下也能使用。
 
 ## Python 与命令行
 

@@ -6,7 +6,7 @@
 
 Shrink a photo, illustration or transparent icon to a few dozen pixels while keeping an eye glint or a wire in the sky. Pick a size and the browser studio estimates a palette for the image. Export a PNG or an indexed JSON grid. Python, the CLI and native applications can run the same C++ core offline.
 
-[Try the browser studio](#browser-studio) · [Gallery and comparisons](docs/gallery.md) · [API and examples](docs/usage.md) · [Image credits](docs/ASSETS.md)
+**[Try it in your browser](https://dragon008li.github.io/teeny-tiny-pixels/?lang=en)** · [Gallery and comparisons](docs/gallery.md) · [API and examples](docs/usage.md) · [Downloads](https://github.com/dragon008li/teeny-tiny-pixels/releases) · [Image credits](docs/ASSETS.md)
 
 | Original · red panda | 64 × 43 · 42 colors selected automatically |
 |:--:|:--:|
@@ -32,13 +32,13 @@ The extra pass can also emphasize stray texture on fur or foliage. Leave it off 
 
 The [static site](web/) includes the WebAssembly binary, fonts and examples. Drop or paste a picture, adjust the resolution, drag the divider to inspect the details, then download a PNG or JSON. Expand **Color** to set or remove a limit or import your own palette. The image stays in the browser. The site has no backend or analytics.
 
-From the checkout, run the following command and open [the local studio](http://127.0.0.1:8080/).
+Open the [live studio](https://dragon008li.github.io/teeny-tiny-pixels/?lang=en) to start immediately. To run it locally, run this command from the repository root and open [the local studio](http://127.0.0.1:8080/).
 
 ```sh
 python -m http.server 8080 --bind 127.0.0.1 --directory web
 ```
 
-The standalone **Teeny Tiny Pixels.html** in the offline distribution opens directly from disk. To rebuild it, run `python scripts/package.py`. For a static host, serve the contents of `web/` with `.wasm` mapped to `application/wasm`. All links and assets work from a subdirectory.
+For offline use, download **Teeny-Tiny-Pixels.html** from [Releases](https://github.com/dragon008li/teeny-tiny-pixels/releases) and open it in a modern browser. To rebuild it, run `python scripts/package.py`. For a static host, serve the contents of `web/` with `.wasm` mapped to `application/wasm`. All links and assets work from a subdirectory.
 
 ## Python and command line
 
