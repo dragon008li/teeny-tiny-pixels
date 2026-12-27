@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf9f5">
+  <meta name="description" content="How few pixels does it take? Turn a picture into tiny, full-color pixel art. Adjust a 1–64 pixel grid beside the original, then save PNG or JSON. Runs locally in your browser.">
+  <title>Teeny Tiny Pixels · Image to pixel art</title>
+  <link rel="icon" type="image/svg+xml" href="mark.svg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" class="icons">
+    <symbol id="icon-github" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M12 .7a11.5 11.5 0 0 0-3.63 22.41c.57.1.78-.25.78-.55v-2.15c-3.19.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.72.08-.7.08-.7 1.16.09 1.77 1.2 1.77 1.2 1.03 1.76 2.7 1.25 3.36.95.1-.74.4-1.25.73-1.53-2.55-.29-5.23-1.28-5.23-5.69 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .96-.3 3.16 1.18A11 11 0 0 1 12 6.28c.98 0 1.95.13 2.87.38 2.2-1.49 3.15-1.18 3.15-1.18.63 1.58.24 2.75.12 3.04.73.8 1.18 1.83 1.18 3.08 0 4.42-2.7 5.39-5.25 5.68.41.36.77 1.06.77 2.14v3.14c0 .3.21.66.8.55A11.5 11.5 0 0 0 12 .7Z"/></symbol>
+    <symbol id="icon-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.5" ry="9.5"/><path d="M2.5 12h19"/></symbol>
+    <symbol id="icon-expand" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></symbol>
+    <symbol id="icon-image" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2.5"/><circle cx="9" cy="9" r="1.5"/><path d="m4 17 5-4 3 2 4-5 5 6"/></symbol>
+    <symbol id="icon-upload" viewBox="0 0 24 24"><path d="M12 16V3m-5 5 5-5 5 5m-13 7v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></symbol>
+    <symbol id="icon-download" viewBox="0 0 24 24"><path d="M12 15V3m-5 7 5 5 5-5M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></symbol>
+    <symbol id="icon-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="icon-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+    <symbol id="icon-plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
+    <symbol id="icon-crop" viewBox="0 0 24 24"><path d="M6 3v13a2 2 0 0 0 2 2h13M3 6h13a2 2 0 0 1 2 2v13"/></symbol>
+    <symbol id="icon-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 3v18m6 0V3M3 9h18m0 6H3"/></symbol>
+    <symbol id="icon-lock" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3m-4 5v2"/></symbol>
+    <symbol id="icon-close" viewBox="0 0 24 24"><path d="m6 6 12 12m0-12L6 18"/></symbol>
+    <symbol id="icon-next" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+    <symbol id="icon-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2.5"/><path d="M16 5V4a1 1 0 0 0-1-1H5a2 2 0 0 0-2 2v10a1 1 0 0 0 1 1h1"/></symbol>
+    <symbol id="icon-reset-icon" viewBox="0 0 24 24"><path d="M4 10a8 8 0 1 1 1.3 7M4 4v6h6"/></symbol>
+    <symbol id="icon-external" viewBox="0 0 24 24"><path d="M6 18 18 6H8m10 0v10"/></symbol>
+  </svg>
+  <header class="top">
+    <div class="wrap header">
+      <a class="wordmark" href="#studio"><img src="mark.svg" width="37" height="32" alt="">Teeny Tiny Pixels</a>
+      <nav data-label="pages">
+        <a href="#studio" data-t="studio" aria-current="page"></a>
+        <a href="#gallery" data-t="gallery"></a>
+        <a href="#guide" data-t="guide"></a>
+      </nav>
+      <div class="utilities">
+        <button id="locale"><svg><use href="#icon-globe"/></svg><span id="language"></span></button>
+        <a class="repo" href="https://github.com/dragon008li/teeny-tiny-pixels" rel="noopener noreferrer" target="_blank"><svg><use href="#icon-github"/></svg>GitHub<svg class="external"><use href="#icon-external"/></svg></a>
+      </div>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="page" id="studio">
+      <div class="intro">
+        <div>
+          <h1><span data-t="headline"></span><svg class="spark" viewBox="0 0 42 37" shape-rendering="crispEdges" aria-hidden="true"><path fill="#ff7340" d="M13 4h5v7h4v4h7v5h-7v4h-4v7h-5v-7H9v-4H2v-5h7v-4h4z"/><path fill="#efac21" d="M33 0h3v5h5v3h-5v5h-3V8h-5V5h5zM31 26h4v4h4v3h-4v4h-4v-4h-4v-3h4z"/></svg></h1>
+          <p data-t="lead"></p>
+        </div>
+        <div class="choose">
+          <span class="drop-hint" data-t="drop"></span>
+          <button class="button ink" id="pick"><svg><use href="#icon-upload"/></svg><span data-t="upload"></span></button>
+          <input type="file" id="file" hidden accept="image/png,image/jpeg,image/webp,image/gif,image/avif,image/bmp">
+        </div>
+      </div>
+      <div id="error" role="alert" hidden></div>
+      <div class="workbench" id="workspace" aria-busy="true">
+        <div class="comparison" id="pictures" data-bg="paper">
+          <article class="panel original">
+            <div class="panel-label">
+              <span class="strong" data-t="original"></span>
+              <span class="info" id="source-size"></span>
+              <button data-label="crop" class="icon" id="crop" disabled><svg><use href="#icon-crop"/></svg></button>
+              <button data-label="expand" data-show="source" class="icon" disabled><svg><use href="#icon-expand"/></svg></button>
+            </div>
+            <div class="canvas"><img alt="" id="source"></div>
+            <button class="undo" id="undo" hidden><svg><use href="#icon-reset-icon"/></svg><span data-t="restore"></span></button>
+          </article>
+          <article class="panel final">
+            <div class="panel-label">
+              <span class="strong" data-t="result"></span>
+              <span id="dimensions" class="plate">30 × 30</span>
+              <button data-label="expand" data-show="current" class="icon" disabled><svg><use href="#icon-expand"/></svg></button>
+            </div>
+            <div class="canvas"><canvas id="current" width="30" height="30" data-label="result"></canvas></div>
+          </article>
+        </div>
+        <div id="working" role="status"><span data-t="preparing"></span></div>
+        <div class="controls">
+          <div class="sizes">
+            <div class="size-line">
+              <label for="edge" data-t="edge"></label>
+              <div class="number">
+                <button class="icon" id="less" data-label="less" disabled><svg><use href="#icon-minus"/></svg></button>
+                <input type="number" id="edgeValue" min="1" max="64" value="30" inputmode="numeric" data-label="edge" disabled>
+                <button class="icon" id="more" data-label="more" disabled><svg><use href="#icon-plus"/></svg></button>
+              </div>
+              <input type="range" min="1" max="64" value="30" step="1" id="edge" disabled>
+              <div id="presets" class="presets" role="group" data-label="presets"></div>
+            </div>
+          </div>
+          <div class="export">
+            <button class="button primary" id="download" disabled><svg><use href="#icon-download"/></svg><span id="exportLabel"></span></button>
+            <button class="button primary" id="choices" data-label="format" aria-haspopup="true" aria-expanded="false" aria-controls="formats" disabled><svg><use href="#icon-down"/></svg></button>
+            <div id="formats" class="popover" hidden></div>
+          </div>
+        </div>
+      </div>
+      <div class="fine">
+        <div class="stat" id="summary" aria-live="polite"></div>
+        <div class="tweaks">
+          <label class="switch"><input type="checkbox" id="remove" checked><span></span><span data-t="remove"></span></label>
+          <button id="show-grid" aria-pressed="false"><svg><use href="#icon-grid"/></svg><span data-t="grid"></span></button>
+          <div id="bg" role="group" data-label="backdrop">
+            <button data-fill="paper" data-label="paper" aria-pressed="true"></button>
+            <button data-fill="night" data-label="night" aria-pressed="false"></button>
+            <button data-fill="checker" data-label="checker" aria-pressed="false"></button>
+          </div>
+        </div>
+      </div>
+      <div class="rail">
+        <strong data-t="try"></strong>
+        <div id="samples"></div>
+        <button class="text-link" id="mine" hidden><svg><use href="#icon-image"/></svg><span data-t="mine"></span></button>
+        <a class="text-link" href="#gallery"><span data-t="compare"></span><svg><use href="#icon-next"/></svg></a>
+      </div>
+      <div class="privacy"><svg><use href="#icon-lock"/></svg><span data-t="privacy"></span></div>
+    </section>
+    <section id="gallery" class="page" hidden>
+      <div class="intro"><div><h1 data-t="galleryTitle"></h1><p data-t="galleryLead"></p></div><a href="#studio" class="button ink"><span data-t="studio"></span><svg><use href="#icon-next"/></svg></a></div>
+      <div id="galleryRows"></div>
+      <p class="credit" data-t="credits"></p>
+    </section>
+    <section id="guide" class="page" hidden>
+      <div class="intro"><div><h1 data-t="guideTitle"></h1><p data-t="guideLead"></p></div><a class="button ink" href="core.zip" download="teeny-tiny-pixels-1.0.0-core.zip" data-file="core.zip"><svg><use href="#icon-download"/></svg><span data-t="code"></span></a></div>
+      <div class="guide-columns">
+        <div id="guideBody"></div>
+        <div class="sample-code">
+          <div class="tabs" id="platforms"><button data-code="python" aria-pressed="true">Python</button><button data-code="js" aria-pressed="false">JavaScript</button><button data-code="cli" aria-pressed="false">CLI</button><button class="icon" id="copy" data-label="copy"><svg><use href="#icon-copy"/></svg></button></div>
+          <pre><code id="code"></code></pre>
+          <p id="runGuide"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap"><div>Teeny Tiny Pixels <span class="version">v1.0.0</span></div><div><a href="LICENSE.txt" data-file="LICENSE.txt" target="_blank" rel="noopener">MIT</a><a href="#gallery" data-t="sources"></a><a href="THIRD_PARTY.txt" data-file="THIRD_PARTY.txt" data-t="notices" target="_blank" rel="noopener"></a></div></footer>
+  <dialog id="lightbox"><div class="dialog-header"><strong id="lightTitle"></strong><button data-label="close" class="icon" data-close="lightbox"><svg><use href="#icon-close"/></svg></button></div><div id="focusImage"></div></dialog>
+  <dialog id="editor"><div class="dialog-header"><strong data-t="crop"></strong><button data-label="close" class="icon" data-close="editor"><svg><use href="#icon-close"/></svg></button></div>
+    <p data-t="chooseArea"></p>
+    <div id="cropArea"><img id="cropPicture" alt="" draggable="false"><div id="selection"></div></div>
+    <div class="dialog-actions"><button id="clearCrop" class="text-link" data-t="restore"></button><button class="button ink" id="applyCrop" data-t="apply"></button></div>
+  </dialog>
+  <div id="toast" role="status" hidden></div>
+  <div id="dropzone" hidden><svg><use href="#icon-upload"/></svg><span data-t="release"></span></div>
+  <noscript>Enable JavaScript to convert images locally. 请开启 JavaScript，在浏览器内转换图片。</noscript>
+  <script src="pixels.js"></script>
+  <script src="content.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

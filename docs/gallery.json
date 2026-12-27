@@ -1,0 +1,340 @@
+{
+  "version": "1.0.0",
+  "inputs": {
+    "scarf": {
+      "path": "web/gallery/scarf.png",
+      "origin": "generated",
+      "sha256": "fab9604c820592bf41524476f89476d09770353d2715f3e4f81a93e1a275d9dd"
+    },
+    "elixir": {
+      "path": "web/gallery/elixir.png",
+      "origin": "generated",
+      "sha256": "702f0fce84b9f10258b9f60ff5408c25a2ae089ef0952a532d44b8317d76ad87"
+    },
+    "chelsea": {
+      "path": "web/gallery/chelsea.png",
+      "origin": "cc0",
+      "sha256": "596aa1e7cb875eb79f437e310381d26b338a81c2da23439704a73c4651e8c4bb"
+    },
+    "pilot": {
+      "path": "web/gallery/pilot.png",
+      "origin": "generated",
+      "sha256": "996b693315974e2c8eb1515b2764a4656e4b288073f62e7de9a4e48b5dde498f"
+    },
+    "panda": {
+      "path": "web/gallery/panda.png",
+      "origin": "generated",
+      "sha256": "e14c93afeae51dfb4b54c70146ca65de81358284bcfd6036aedab69f6a0ec6ec"
+    },
+    "tram": {
+      "path": "web/gallery/tram.png",
+      "origin": "generated",
+      "sha256": "19a626e3944586ff88745afba542566e95ad7f49d6823a54c571a1e948292867"
+    },
+    "cable": {
+      "path": "web/gallery/cable.png",
+      "origin": "code",
+      "sha256": "d035acb9c1587e6490c719d8638fdf839b3e81ce71fec571338d53f2671077e4"
+    },
+    "coffee": {
+      "path": "web/gallery/coffee.png",
+      "origin": "cc0",
+      "sha256": "cc02f8ca188b167c775a7101b5d767d1e71792cf762c33d6fa15a4599b5a8de7"
+    },
+    "lake": {
+      "path": "web/gallery/lake.png",
+      "origin": "generated",
+      "sha256": "11d7e04dfd43de82f8e19d3d1770a12a3a3e5522a27e67ed866747f4303378c8"
+    }
+  },
+  "outputs": {
+    "web/steps/scarf-5.png": {
+      "input": "scarf",
+      "size": 5,
+      "scale": 48,
+      "colors": 23,
+      "filled": 23,
+      "rgba": "f9cc84a08bb566664c84d545f6d3519459a2a0b0649545bde42b875fc3e1ce20"
+    },
+    "web/steps/scarf-8.png": {
+      "input": "scarf",
+      "size": 8,
+      "scale": 30,
+      "colors": 48,
+      "filled": 48,
+      "rgba": "070521acec61ee0abf5fe2314993ca7d35ee510966ca91eb8cb45b0aa9f8820c"
+    },
+    "web/steps/scarf-15.png": {
+      "input": "scarf",
+      "size": 15,
+      "scale": 16,
+      "colors": 151,
+      "filled": 152,
+      "rgba": "16870e9d95feb91e7faf722fc42b5d76e026e1f48682b419bd99daa22368823d"
+    },
+    "web/steps/scarf-30.png": {
+      "input": "scarf",
+      "size": 30,
+      "scale": 8,
+      "colors": 570,
+      "filled": 582,
+      "rgba": "a32b4ab613508f6abdff7ef5d06c9348f57d09cee773cd8449b11096af2b09b4"
+    },
+    "web/steps/elixir-5.png": {
+      "input": "elixir",
+      "size": 5,
+      "scale": 48,
+      "colors": 13,
+      "filled": 14,
+      "rgba": "c50f15394e657d082f3bad654f2eec9a24aaf004e19ddc24b4dfa21fe83df25e"
+    },
+    "web/steps/elixir-8.png": {
+      "input": "elixir",
+      "size": 8,
+      "scale": 30,
+      "colors": 24,
+      "filled": 25,
+      "rgba": "efceb2ef54fecd9084d042ff1b2e5e766fe772ecddb0282e2c43734867876deb"
+    },
+    "web/steps/elixir-15.png": {
+      "input": "elixir",
+      "size": 15,
+      "scale": 16,
+      "colors": 92,
+      "filled": 92,
+      "rgba": "13f71d425748664e87475c976e8cb1f5e96e4fccf0d85a027b507d56a1d8688a"
+    },
+    "web/steps/elixir-30.png": {
+      "input": "elixir",
+      "size": 30,
+      "scale": 8,
+      "colors": 358,
+      "filled": 359,
+      "rgba": "901e230f47eeefdf486dee2b58322e8f2adc9d3d2835347c3e158b79bf6e2b92"
+    },
+    "web/steps/chelsea-5.png": {
+      "input": "chelsea",
+      "size": 5,
+      "scale": 48,
+      "colors": 15,
+      "filled": 15,
+      "rgba": "fa91c92af718f2daac969db23bf496b540a0c1264101cf36dea6ce15ca535d71"
+    },
+    "web/steps/chelsea-8.png": {
+      "input": "chelsea",
+      "size": 8,
+      "scale": 30,
+      "colors": 44,
+      "filled": 44,
+      "rgba": "0124179d45404a2205c23f0c4ebb47f9b92572922539b7a8a942e9a65f3b6a09"
+    },
+    "web/steps/chelsea-15.png": {
+      "input": "chelsea",
+      "size": 15,
+      "scale": 16,
+      "colors": 135,
+      "filled": 135,
+      "rgba": "954c803a989910b1d052e1d556685f1a0014e1dcb42c907d1437996ed0065dba"
+    },
+    "web/steps/chelsea-30.png": {
+      "input": "chelsea",
+      "size": 30,
+      "scale": 8,
+      "colors": 498,
+      "filled": 504,
+      "rgba": "4451779f660b04bd3663409640b0ab4b1d67ae2d7a91786dd3f2c11ab6412bdb"
+    },
+    "web/steps/pilot-5.png": {
+      "input": "pilot",
+      "size": 5,
+      "scale": 48,
+      "colors": 15,
+      "filled": 15,
+      "rgba": "fc21d3669b7a59c219ec44d3caedf0f3f5a08773f2931226717c9bca7bfe6e23"
+    },
+    "web/steps/pilot-8.png": {
+      "input": "pilot",
+      "size": 8,
+      "scale": 30,
+      "colors": 44,
+      "filled": 44,
+      "rgba": "9a7879623f50f43601ec6d83f61875ce66bab774bfef84b03f1f360f453990f4"
+    },
+    "web/steps/pilot-15.png": {
+      "input": "pilot",
+      "size": 15,
+      "scale": 16,
+      "colors": 135,
+      "filled": 135,
+      "rgba": "1e08d53b7f7deded71684e5ec95f39364b260880a4026ab6e2b12233ed75de05"
+    },
+    "web/steps/pilot-30.png": {
+      "input": "pilot",
+      "size": 30,
+      "scale": 8,
+      "colors": 523,
+      "filled": 532,
+      "rgba": "9479de2deaf92a9d1a8a5f1386bf10abdc81c93e50a2e7d9e9f60d2c8fbfb40d"
+    },
+    "web/steps/panda-5.png": {
+      "input": "panda",
+      "size": 5,
+      "scale": 48,
+      "colors": 14,
+      "filled": 15,
+      "rgba": "c31053b63ae968219fae1bce01e5661c4ef644cd9a47f10812835e439658c50a"
+    },
+    "web/steps/panda-8.png": {
+      "input": "panda",
+      "size": 8,
+      "scale": 30,
+      "colors": 44,
+      "filled": 44,
+      "rgba": "719acfe1530ff73d22185b8629d54de293f19bd636116051b00641cfa3e4e27b"
+    },
+    "web/steps/panda-15.png": {
+      "input": "panda",
+      "size": 15,
+      "scale": 16,
+      "colors": 135,
+      "filled": 135,
+      "rgba": "e65f047f61e853f8e52124d5e3a35a931e8809f62887adb38ce4791019490447"
+    },
+    "web/steps/panda-30.png": {
+      "input": "panda",
+      "size": 30,
+      "scale": 8,
+      "colors": 525,
+      "filled": 532,
+      "rgba": "2bd7c1e4fcfecf484ab74607a4c82778a774b105002128617617c47dff1f7bff"
+    },
+    "web/steps/tram-5.png": {
+      "input": "tram",
+      "size": 5,
+      "scale": 48,
+      "colors": 15,
+      "filled": 15,
+      "rgba": "c9e3648f29ac917f3af522a1cb3ea0b22060d3aafc210dcaf9b5c4fc695b6929"
+    },
+    "web/steps/tram-8.png": {
+      "input": "tram",
+      "size": 8,
+      "scale": 30,
+      "colors": 44,
+      "filled": 44,
+      "rgba": "287a5989db124c63742db984468c6938575a8c49a87a99c05ad6af30edd474a4"
+    },
+    "web/steps/tram-15.png": {
+      "input": "tram",
+      "size": 15,
+      "scale": 16,
+      "colors": 135,
+      "filled": 135,
+      "rgba": "adf71e677b701c8669a5c1fbf6404313b167d033cebe16ba317f040da842bd54"
+    },
+    "web/steps/tram-30.png": {
+      "input": "tram",
+      "size": 30,
+      "scale": 8,
+      "colors": 532,
+      "filled": 532,
+      "rgba": "6d88c9e07e2c0f3bd9156ad47d90f5f9f7ed61705bd14645eb3776425add8304"
+    },
+    "web/steps/cable-5.png": {
+      "input": "cable",
+      "size": 5,
+      "scale": 48,
+      "colors": 14,
+      "filled": 15,
+      "rgba": "356e2567a62d66c27ebf23d4354c8b9ceb9770089622557ee1cb167444b07a95"
+    },
+    "web/steps/cable-8.png": {
+      "input": "cable",
+      "size": 8,
+      "scale": 30,
+      "colors": 40,
+      "filled": 44,
+      "rgba": "2e178b4fa4d53bfc275ed978fa737ba02101fb3bc20a236a0900b256907a5778"
+    },
+    "web/steps/cable-15.png": {
+      "input": "cable",
+      "size": 15,
+      "scale": 16,
+      "colors": 107,
+      "filled": 135,
+      "rgba": "9efbc019572c1610d6939a087e0b3bc4fcfded5bb3fd46e669a5f2628a60bd4c"
+    },
+    "web/steps/cable-30.png": {
+      "input": "cable",
+      "size": 30,
+      "scale": 8,
+      "colors": 303,
+      "filled": 532,
+      "rgba": "ee0b24afa3e7d5a6b2f2088b3f97cd22a8ed6a086d7304fc7c094eeba81cd99e"
+    },
+    "web/steps/coffee-5.png": {
+      "input": "coffee",
+      "size": 5,
+      "scale": 48,
+      "colors": 15,
+      "filled": 15,
+      "rgba": "273eb61d271bda17b499fd7678561241b99935a945a4d81eedda9ad07ad25328"
+    },
+    "web/steps/coffee-8.png": {
+      "input": "coffee",
+      "size": 8,
+      "scale": 30,
+      "colors": 44,
+      "filled": 44,
+      "rgba": "50a986c663c33a1fdce27e4c17b0fbf39bc377a69151e0b0a62f164ed0fcfc87"
+    },
+    "web/steps/coffee-15.png": {
+      "input": "coffee",
+      "size": 15,
+      "scale": 16,
+      "colors": 135,
+      "filled": 135,
+      "rgba": "c49f4db1d52127e649dcbdfcaa867d6807c8c0cb775be7acf016f8366765d889"
+    },
+    "web/steps/coffee-30.png": {
+      "input": "coffee",
+      "size": 30,
+      "scale": 8,
+      "colors": 522,
+      "filled": 532,
+      "rgba": "6a97d2500978fe088d354982814f024e756ee664bb32d35fd9015d90089e0cc0"
+    },
+    "web/steps/lake-5.png": {
+      "input": "lake",
+      "size": 5,
+      "scale": 48,
+      "colors": 15,
+      "filled": 15,
+      "rgba": "afda5e0e560e633bc672823c987467b83da377a40ee64d59824d1a2f97c11153"
+    },
+    "web/steps/lake-8.png": {
+      "input": "lake",
+      "size": 8,
+      "scale": 30,
+      "colors": 44,
+      "filled": 44,
+      "rgba": "ea70c4ba948b809847ecc820b1730a146638001124aafcf04a9f13c2bb7dff5e"
+    },
+    "web/steps/lake-15.png": {
+      "input": "lake",
+      "size": 15,
+      "scale": 16,
+      "colors": 135,
+      "filled": 135,
+      "rgba": "9ff0cc8c11a1c91850a339ca445db3513b0ed1c96c181bdd61ad57cc7c94427e"
+    },
+    "web/steps/lake-30.png": {
+      "input": "lake",
+      "size": 30,
+      "scale": 8,
+      "colors": 527,
+      "filled": 532,
+      "rgba": "c6618c9ff09a0b6a2fa4414817276d4ee317d2aa0dc2eb126f7aaebb89cd272f"
+    }
+  }
+}

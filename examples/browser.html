@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Teeny Tiny Pixels · Minimal browser example</title>
+<style>
+  body {max-width:36rem;margin:2rem auto;padding:0 1rem;font:1rem/1.5 system-ui;color:#242329;background:#faf9f5}
+  input,canvas {width:100%}canvas {display:block;image-rendering:pixelated;background:#fff}
+</style>
+<h1>How small can a cable car get?</h1>
+<canvas width="30" height="30" aria-label="A cable car above the mountains"></canvas>
+<label>Grid size <output>30</output><input type="range" min="1" max="64" value="30" disabled></label>
+<script src="../web/pixels.js"></script>
+<script>
+  async function run() {
+    const source = new Image();
+    source.src = "./source.png";
+    const [engine] = await Promise.all([TeenyTinyPixels.create("../web/pixels.wasm"), source.decode()]);
+    const tmp = document.createElement("canvas");
+    tmp.width = source.naturalWidth;
+    tmp.height = source.naturalHeight;
+    const ctx = tmp.getContext("2d");
+    ctx.drawImage(source, 0, 0);
+    const image = ctx.getImageData(0, 0, tmp.width, tmp.height);
+    const drawing = engine.prepare(image.data, image.width, image.height);
+    const out = document.querySelector("canvas");
+    const size = document.querySelector("input");
+    const update = () => {
+      const n = size.valueAsNumber;
+      out.width = out.height = n;
+      out.getContext("2d").putImageData(new ImageData(drawing.raster(n), n, n), 0, 0);
+      document.querySelector("output").value = n;
+    };
+    size.disabled = false;
+    size.addEventListener("input", update);
+    window.addEventListener("pagehide", e => { if (!e.persisted) drawing.close(); });
+    update();
+  }
+  run().catch(() => { document.querySelector("output").textContent = "Serve the project root over HTTP."; });
+</script>
+</html>
