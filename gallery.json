@@ -1,0 +1,110 @@
+[
+  {
+    "id": "scarf",
+    "title": [
+      "围巾小熊猫",
+      "Little Scout"
+    ],
+    "caption": [
+      "尖耳朵、白眉毛和一条蓝绿围巾。",
+      "Pointed ears, cream brows and a teal scarf."
+    ],
+    "credit": "generated"
+  },
+  {
+    "id": "elixir",
+    "title": [
+      "星光药水",
+      "Starlight elixir"
+    ],
+    "caption": [
+      "从瓶塞到星星，看看红绳在哪一档出现。",
+      "Watch for the red ribbon just below the cork."
+    ],
+    "credit": "generated"
+  },
+  {
+    "id": "chelsea",
+    "title": [
+      "虎斑猫",
+      "Chelsea"
+    ],
+    "caption": [
+      "试试眼睛需要几格才能容下瞳孔和反光。",
+      "How much room does a pupil need for a glint?"
+    ],
+    "credit": "cc0"
+  },
+  {
+    "id": "pilot",
+    "title": [
+      "迎风飞行",
+      "Into the wind"
+    ],
+    "caption": [
+      "看红围巾和侧脸的轮廓。",
+      "Follow the profile and the red scarf."
+    ],
+    "credit": "generated"
+  },
+  {
+    "id": "panda",
+    "title": [
+      "树上的小熊猫",
+      "Red panda"
+    ],
+    "caption": [
+      "比较眼睛周围的黑色斑纹和浅色耳缘。",
+      "Look at the eye patches and the light rims of the ears."
+    ],
+    "credit": "generated"
+  },
+  {
+    "id": "tram",
+    "title": [
+      "午后电车",
+      "Sunlit tram"
+    ],
+    "caption": [
+      "看看车窗什么时候能彼此分开。",
+      "Find the first size where the windows separate."
+    ],
+    "credit": "generated"
+  },
+  {
+    "id": "cable",
+    "title": [
+      "落日缆车",
+      "Sunset cable car"
+    ],
+    "caption": [
+      "不同粗细的缆绳会在不同尺寸消失。",
+      "The cables disappear at different sizes."
+    ],
+    "credit": "code"
+  },
+  {
+    "id": "coffee",
+    "title": [
+      "咖啡时光",
+      "Coffee"
+    ],
+    "caption": [
+      "看白色杯沿和杯柄之间的空隙。",
+      "Watch the space between the handle and the cup."
+    ],
+    "credit": "cc0"
+  },
+  {
+    "id": "lake",
+    "title": [
+      "雪山晨光",
+      "Alpine dawn"
+    ],
+    "caption": [
+      "沿着远处的雪线，找找湖边的小屋。",
+      "Trace the snow line and look for the cabin."
+    ],
+    "credit": "generated"
+  }
+]
